@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Grade Average Calculator",
+  "version": "1.0",
+  "description": "Captures all grades from an HTML table on a grade portal web interface and calculates the actual average.",
+  "permissions": ["scripting", "activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["https://<your_website_here>/*"], 
+      "js": ["calculator.js"]
+    }
+  ]
+}
